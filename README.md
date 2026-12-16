@@ -1,7 +1,7 @@
 # FRC-2026
 Code for 1002's 2026 robot, Entropy.
 
-![Robot Image](/images/Entropy.png)
+![Robot Image](/Entropy.png)
 
 ## Credit to:
 - 1678:
@@ -14,4 +14,4 @@ Code for 1002's 2026 robot, Entropy.
   
 - 254:
   
-  Auto Aim
+  Auto aim
